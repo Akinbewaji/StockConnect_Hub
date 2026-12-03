@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules/
 build/
 dist/
@@ -62,3 +63,35 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
+=======
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment variables
+.env.*.local
+
+# Frontend
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.production
+
+# Backend
+Backend/.env
+Backend/.env.local
+Backend/.env.production
+
+# Database
+*.db
+*.sqlite
+
+# Allow example files only
+!.env.example
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+>>>>>>> 0251a4088a8d36bfd2818264fc5fca92c554cf87

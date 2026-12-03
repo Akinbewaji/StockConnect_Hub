@@ -2,6 +2,7 @@
 
 A premium ecosystem for business management, point-of-sale (POS), and a unified customer marketplace. StockConnect bridges the gap between store owners and customers with real-time communication, AI insights, and seamless payments.
 
+<<<<<<< HEAD
 ## 🌟 Modern Gateway
 
 - **Unified Landing Page**: A sophisticated "tech-themed" entry point to navigate between the Business Dashboard (Admin) and the Customer Marketplace.
@@ -21,6 +22,10 @@ A premium ecosystem for business management, point-of-sale (POS), and a unified 
 ## 🛍️ Customer Marketplace (Global Platform)
 ## New & Advanced Features
 
+=======
+## New & Advanced Features
+
+>>>>>>> 0251a4088a8d36bfd2818264fc5fca92c554cf87
 ### Two-Way Business Messaging
 - **Customer Chat**: Customers can message businesses directly from the User site.
 - **Admin Inbox**: Dedicated "Messages" tab for business owners to view and reply to customer inquiries.
