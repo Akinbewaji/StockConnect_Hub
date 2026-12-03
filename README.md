@@ -19,6 +19,24 @@ A premium ecosystem for business management, point-of-sale (POS), and a unified 
 - **💹 Cash Flow Analytics**: Comprehensive financial reporting with revenue vs. expense visualization.
 
 ## 🛍️ Customer Marketplace (Global Platform)
+## New & Advanced Features
+
+### Two-Way Business Messaging
+- **Customer Chat**: Customers can message businesses directly from the User site.
+- **Admin Inbox**: Dedicated "Messages" tab for business owners to view and reply to customer inquiries.
+- **Real-time Notifications**: Instant message delivery powered by Socket.io.
+
+### Enhanced Authentication (Premium Flow)
+- **Mandatory Email**: All customer accounts now require a verified email address.
+- **Dual-Channel OTP**: Users can choose to receive verification codes via **SMS** (Africa's Talking) or **Email**.
+- **Resend OTP**: Built-in countdown timer and retry logic for verification codes.
+- **Extended Profiles**: Capture customer delivery addresses (Street, City, State) during registration.
+
+### Global Product Visibility
+- **Cross-Business Browsing**: Customers can browse products from all registered businesses on a single platform.
+- **Intelligent Routing**: Automatic filtering of inventory based on the selected business or global search.
+
+## Core Functionality
 
 - **🌍 Unified Shopping**: Browse and search products across all registered businesses from a single, high-performance interface.
 - **💬 Real-time Chat**: Connect directly with business owners for inquiries, pricing, or support via built-in messaging.

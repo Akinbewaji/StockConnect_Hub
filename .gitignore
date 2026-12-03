@@ -32,3 +32,33 @@ Landing/.env.production
 
 # Allow example files only
 !.env.example
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment variables
+.env.*.local
+
+# Frontend
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.production
+
+# Backend
+Backend/.env
+Backend/.env.local
+Backend/.env.production
+
+# Database
+*.db
+*.sqlite
+
+# Allow example files only
+!.env.example
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
