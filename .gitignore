@@ -21,6 +21,11 @@ Backend/.env
 Backend/.env.local
 Backend/.env.production
 
+# Landing
+Landing/.env
+Landing/.env.local
+Landing/.env.production
+
 # Database
 *.db
 *.sqlite
